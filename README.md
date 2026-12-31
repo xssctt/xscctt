@@ -60,7 +60,7 @@ Milvus · LangChain · RAG · LLM
 
 <p align="center">
   <img
-    src="[https://cdn.jsdelivr.net/gh/xssctt/xssctt@output/github-contribution-grid-snake.svg?v=2](https://github.com/xssctt/xscctt/blob/output/github-contribution-grid-snake.svg)"
+    src="https://cdn.jsdelivr.net/gh/xssctt/xssctt@output/github-contribution-grid-snake-dark.svg"
     alt="GitHub Contribution Snake"
     width="100%"
   />
