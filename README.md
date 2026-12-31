@@ -2,7 +2,7 @@
 
 **Backend Developer · Full-Stack Developer · Technology Explorer**
 
-专注于后端开发、数据平台、系统架构与 AI 技术探索。
+专注于后端开发、数据平台、系统架构与 AI 技术探索。  
 Focused on backend engineering, data platforms, system architecture, and AI technologies.
 
 ---
@@ -12,53 +12,59 @@ Focused on backend engineering, data platforms, system architecture, and AI tech
 - 🔭 **后端开发**：Java、Spring Boot，关注高并发与系统设计。
 - 🌱 **数据与 AI**：分布式系统、数据工程、LLM、RAG 应用开发。
 - 🎨 **跨界探索**：对软件工程、3D 建模保持热情。
-- 📫 **联系方式**：见页面底部。
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Backend**
+**Backend**  
 Java · Spring Boot · Python · Node.js
 
-**Frontend**
+**Frontend**  
 Vue.js · JavaScript · TypeScript · HTML · CSS
 
-**Database & Infrastructure**
+**Database & Infrastructure**  
 MySQL · Redis · PostgreSQL · Docker · Linux · Nginx
 
-**AI & Data**
+**AI & Data**  
 Milvus · LangChain · RAG · LLM
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Overview
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=xssctt&show_icons=true&hide_border=true&theme=transparent&locale=cn&custom_title=统计概览" alt="GitHub Stats" />
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=xssctt&theme=github_dark"
+    alt="GitHub Profile Details"
+    width="100%"
+  />
 </p>
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=xssctt&layout=compact&hide_border=true&theme=transparent&locale=cn&custom_title=常用语言" alt="Top Languages" />
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=xssctt&theme=github_dark"
+    alt="Repos Per Language"
+    width="49%"
+  />
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=xssctt&theme=github_dark"
+    alt="Most Commit Language"
+    width="49%"
+  />
 </p>
 
 ---
 
-## 🔥 Contribution Streak
+## 🐍 Contribution Snake
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api/streak?username=xssctt&theme=transparent&hide_border=true&locale=cn" alt="GitHub Streak" />
+  <img
+    src="https://cdn.jsdelivr.net/gh/xssctt/xssctt@output/github-contribution-grid-snake.svg?v=2"
+    alt="GitHub Contribution Snake"
+    width="100%"
+  />
 </p>
-
----
-
-## 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=xssctt&theme=transparent&hide_border=true&locale=cn" alt="Activity Graph" />
-</p>
-
-> 该图表展示近期的贡献活跃度，如果图片未显示，通常是上游服务临时限流，刷新页面即可恢复。
 
 ---
 
